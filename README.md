@@ -26,3 +26,7 @@ python3 parse.py
 ```
 Collar saves 7,655 tokens (35%) vs Claude Code on identical task.
 ```
+
+## Author
+
+A specdog project by **[Justin DiClemente](https://github.com/logohere)**.
